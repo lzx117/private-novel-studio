@@ -1,0 +1,25 @@
+schema_version: 1
+book_id: {BOOK_ID}
+title: {TITLE}
+language: zh-CN
+genre: {GENRE}
+target_reader: {TARGET_READER}
+platform: {PLATFORM}
+target_length_chars: {TARGET_LENGTH}
+chapter_length_chars:
+  min: {CHAPTER_MIN}
+  max: {CHAPTER_MAX}
+narration:
+  pov: {POV}
+  tense: {TENSE}
+automation: chapter_confirmation
+human_gates:
+  style_profile: required
+  master_outline: required
+  chapter_brief: required
+  final_chapter: required
+  canon_update: required
+retrieval:
+  mode: file_context
+  vector_enabled: false
+

@@ -1,0 +1,14 @@
+schema_version: 1
+chapter_id: {CHAPTER_ID}
+new_facts: []
+character_changes: []
+relationship_changes: []
+timeline_events: []
+foreshadowing_changes: []
+unresolved_questions: []
+conflicts_requiring_user_decision: []
+approval:
+  status: pending
+  approved_by: ""
+canon_updates_applied: false
+

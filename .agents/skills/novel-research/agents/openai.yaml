@@ -1,0 +1,6 @@
+interface:
+  display_name: "小说调研"
+  short_description: "调查真实细节并区分事实、争议和创作推演"
+  default_prompt: "使用 $novel-research 调查当前情节所需的真实细节并记录来源。"
+policy:
+  allow_implicit_invocation: false

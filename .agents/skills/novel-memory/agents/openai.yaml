@@ -1,0 +1,6 @@
+interface:
+  display_name: "小说记忆"
+  short_description: "管理 Canon、上下文、连续性和批准归档"
+  default_prompt: "使用 $novel-memory 组装章节上下文并检查连续性冲突。"
+policy:
+  allow_implicit_invocation: false

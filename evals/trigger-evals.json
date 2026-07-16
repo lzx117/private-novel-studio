@@ -1,0 +1,23 @@
+[
+  {"query": "我想开一本现代悬疑长篇，现在只有一个出租屋里永远亮着的冰箱这个画面", "should_trigger": true},
+  {"query": "继续我们那本书的第八章，先给我三个情节方向", "should_trigger": true},
+  {"query": "这章写完了，帮我检查人物位置、时间线和没回收的伏笔", "should_trigger": true},
+  {"query": "我给你三段自己的旧文，请分析成以后写小说都能用的审美档案", "should_trigger": true},
+  {"query": "把第4章改得更克制一点，但别动母女关系已经破裂这个事实", "should_trigger": true},
+  {"query": "主线中途要改，原来的师父改成幕后对手，先分析会影响哪些章", "should_trigger": true},
+  {"query": "查一下1990年代县级刑警办案会接触哪些纸质档案，给小说用", "should_trigger": true},
+  {"query": "给我的仙侠群像做人物关系和当前状态表，后面写章时别忘", "should_trigger": true},
+  {"query": "审这段正文，别只看错字，重点看人物动机和叙述距离", "should_trigger": true},
+  {"query": "这一章我批准了，整理delta给我确认后再归档", "should_trigger": true},
+  {"query": "帮我写一封给出版社编辑的投稿邮件", "should_trigger": false},
+  {"query": "把这份产品需求写成用户故事和验收标准", "should_trigger": false},
+  {"query": "分析《红楼梦》在中国文学史中的影响，写一篇课程论文", "should_trigger": false},
+  {"query": "把我上传的小说排版成A5尺寸的PDF，不需要修改内容", "should_trigger": false},
+  {"query": "统计这本小说每章字数并生成Excel折线图", "should_trigger": false},
+  {"query": "请翻译这段英文小说，保持原意", "should_trigger": false},
+  {"query": "为已经定稿的小说封面生成一张无文字插画", "should_trigger": false},
+  {"query": "写一个Python脚本，把目录里的markdown合并成一个文件", "should_trigger": false},
+  {"query": "给我推荐十本近五年的悬疑小说，只要书单", "should_trigger": false},
+  {"query": "检查这个GitHub项目的单元测试为什么失败", "should_trigger": false}
+]
+

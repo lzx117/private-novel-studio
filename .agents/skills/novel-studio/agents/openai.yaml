@@ -1,0 +1,7 @@
+interface:
+  display_name: "私人小说工作室"
+  short_description: "总编辑式管理中文长篇规划、写作、审稿和记忆"
+  default_prompt: "使用 $novel-studio 继续当前小说工作，并遵守作者确认节点。"
+policy:
+  allow_implicit_invocation: true
+

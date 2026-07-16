@@ -1,0 +1,21 @@
+schema_version: 1
+chapter_id: {CHAPTER_ID}
+status: planned
+goal: ""
+pov_character: ""
+story_time: ""
+locations: []
+characters: []
+must_happen: []
+must_not_happen: []
+foreshadowing:
+  plant: []
+  advance: []
+  resolve: []
+emotion_arc: ""
+target_length_chars:
+  min: 2500
+  max: 4500
+ending_strategy: natural
+author_notes: ""
+

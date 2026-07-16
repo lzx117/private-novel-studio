@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Third-party source snapshots are downloaded locally and audited separately.
+Skills/_sources/
+
+# Novel projects are private author data and never belong in the skill repository.
+projects/*
+!projects/.gitkeep

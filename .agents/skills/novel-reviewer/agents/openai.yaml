@@ -1,0 +1,6 @@
+interface:
+  display_name: "小说审稿"
+  short_description: "独立检查连续性、人物、因果、节奏和文风"
+  default_prompt: "使用 $novel-reviewer 独立审查当前章节并输出分级问题。"
+policy:
+  allow_implicit_invocation: false

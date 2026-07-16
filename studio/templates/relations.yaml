@@ -1,0 +1,12 @@
+schema_version: 1
+relations: []
+
+# - id: rel-001
+#   source: char-001
+#   target: char-002
+#   type: ally
+#   public_state: ""
+#   private_state: ""
+#   since_chapter: null
+#   last_updated_chapter: null
+

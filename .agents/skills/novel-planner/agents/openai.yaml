@@ -1,0 +1,6 @@
+interface:
+  display_name: "小说策划"
+  short_description: "设计人物、世界、大纲和章节任务卡"
+  default_prompt: "使用 $novel-planner 为当前作品生成可审批的章节任务卡。"
+policy:
+  allow_implicit_invocation: false
