@@ -2,6 +2,7 @@ __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
+.tools/
 
 # Third-party source snapshots are downloaded locally and audited separately.
 Skills/_sources/
